@@ -3,7 +3,7 @@ Wedjat is meant to allow individuals with a range of movement disabilities to pe
 ### Who is Wedjat for?
 Wedjat is targeted at two groups of people:
 
-1. Individuals with locked-in syndrome. In particular, these people are capable of one gesture (e.g. an upward eye gaze), but whose vision and eye movements are not reliable enough for the reliable use of eye-tracking software. These people can communicate with a computer via aural "scanning", where the computer steps through a list of available options and awaits a gaze from the user to indicate a selection. For these individuals, the goal of the program is to allow the user to enter text or ask for help without a human aid being present in the room.
+1. Individuals with locked-in syndrome. In particular, these people are capable of one gesture (e.g. an upward eye gaze), but their vision and eye movements are not reliable enough for the reliable use of eye-tracking software. These people can communicate with a computer via aural "scanning", where the computer steps through a list of available options and awaits a gaze from the user to indicate a selection. For these individuals, the goal of the program is to allow the user to enter text or ask for help without a human aid being present in the room.
 
 2. Individuals with somewhat great mobility, for whom a very simple computer interface is desirable. For example, an elderly person with movement difficult but enough mobility to operate, say, a joystick, might prefer a simple interface with limited functionality over the challenge of interacting with a modern operating system.
 
