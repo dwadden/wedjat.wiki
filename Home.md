@@ -9,6 +9,3 @@ Wedjat is targeted at two groups of people:
 
 ### Who *isn't* Wedjat for?
 Wedjat is not meant for individuals with good eye control and comfort with a computer. These people will be much better-served by one of the excellent (and much more mature) pieces of eye-tracking software for individuals with disabilities. For Windows users, the [OptiKey](https://github.com/OptiKey/OptiKey/wiki) program is a great option.
-
-### Help for users.
-Check out the User's Guide for more information on how to use Wedjat. This wiki is a work in progress. Questions and comments are welcome!
