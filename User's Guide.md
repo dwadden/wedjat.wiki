@@ -14,6 +14,6 @@ A note to the mathematical reader: the order of letters in this scanning scheme 
 
 Below is a screenshot of the Wedjat UI.
 
-![wedjat UI](./img.wedjat-ui.png)
+![wedjat UI](./img/wedjat-ui.png)
 
 Wedjat mimics the role of Jane's friend, who announced options and awaited an upward gaze from Jane as confirmation.
