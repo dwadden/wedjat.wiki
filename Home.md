@@ -20,4 +20,4 @@ The Wejat was the ancient Egyptian symbol for the [Eye of Horus](https://en.wiki
 
 ### More information
 
-Wedjat was created in collaboration with Dr. Yih Lerh Huang, who builds inexpensive, personalized assistive technology devices. Check out his blog, (Ability Spectrum)[http://abilityspectrum.com/].
+Wedjat was created in collaboration with Dr. Yih Lerh Huang, who builds inexpensive, personalized assistive technology devices. Check out his blog, [Ability Spectrum](http://abilityspectrum.com/).
